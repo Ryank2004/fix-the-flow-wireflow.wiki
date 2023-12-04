@@ -19,7 +19,7 @@ De website moet tevens voor iedereen te gebruiken zijn, ook jongeren dus. Het is
 **User Story** 
 <br>
 
-Als buurtbewoner van Amsterdam-West wil ik een overzicht kunnen zien wat er word aangeboden en gezocht, zodat ik me daarna verder kan inlezen over een initiatief of er een kan aanmelden.
+Als buurtbewoner van Amsterdam-West wil ik een overzicht kunnen zien van wat er word aangeboden en gezocht, zodat ik me daarna verder kan inlezen en kan aanmelden of een initiatief kan aanmelden.
 
 ## Definition of done
 
