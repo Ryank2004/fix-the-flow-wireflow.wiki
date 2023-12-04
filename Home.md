@@ -8,9 +8,9 @@ Fix the flow - Interactive website <br>
 
 ## User Story
 
-**Wie is de gebruiker?** 
+**Wie is de gebruiker?** <br>
 <br>
-<br>
+
 De gebruiker van mijn website voor de opdrachtgever zal een buurtbewoner van Amsterdam-West zijn.
 De website is meer gericht op volwassenen en ouderen die misschien weinig sociaal contact hebben.
 Met de initiatieven kunnen we de gebruiker sociale bijeenkomsten en evenementen aanbieden.
