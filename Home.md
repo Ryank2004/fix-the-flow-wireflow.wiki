@@ -6,6 +6,18 @@ Deze deeltaak hoort bij de leertaak:
 
 Fix the flow - Interactive website <br>
 
+## User Story
+
+**Wie is de gebruiker?**
+
+De gebruiker van mijn website voor de opdrachtgever zal een buurtbewoner zijn van Amsterdam-West.
+De website is meer gericht op volwassenen en ouderen die misschien weinig sociaal contact hebben.
+Met de initiatieven kunnen we de gebruiker sociale bijeenkomsten en evenementen aanbieden.
+De website moet tevens voor iedereen te gebruiken zijn, ook jongeren dus. Het is ook niet perse van toepassing dat de initiatieven allemaal sociaal zijn. Het mag juist van alles zijn, maar het onderliggende idee moet er ook zijn.
+
+**User Story**
+Als buurtbewoner van Amsterdam-West wil ik een overzicht kunnen zien wat er word aangeboden en gezocht, zodat ik me daarna verder kan inlezen over een initiatief of er een kan aanmelden.
+
 ## Definition of done
 
 Deze opdracht is done als
