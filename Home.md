@@ -6,6 +6,15 @@ Deze deeltaak hoort bij de leertaak:
 
 Fix the flow - Interactive website <br>
 
-<img width="632" alt="Screenshot 2023-12-04 at 11 05 42" src="https://github.com/Ryank2004/fix-the-flow-wireflow/assets/25478764/69aea1ef-975c-4774-acfe-c704d649af3e">
+## Definition of done
+
+Deze opdracht is done als
+
+ * Het is duidelijk wie de gebruiker is
+ * Er is een User Story geschreven van de interactie
+ * Er is een Wireflow getekend met alle mogelijke output (states en/of schermen)
+ * Alle states hebben een nummer, titel en beschrijving
+ * De user flow en de interactie zijn goed weergegeven
+ * De opdracht is gedocumenteerd in de Readme van de deeltaak
 
 ## Analyseren
